@@ -546,16 +546,21 @@ main .eyebrow,.member .role,.history time,.person .role{color:var(--ink)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
-/* größere Schrift */
-body,main p,main li,main dd,main dt,main address,.lead,.prose p,p.prose,.legal p,.history p,.member .body p,.fact p,.gallery figcaption,.gallery figcaption span,.cap,main p.muted,.stat span,.hero-lead,.cd-meta,.team-hero .hero-lead{font-size:1.1875rem;line-height:1.6}
-@media (max-width:600px){body,main p,main li,main dd,main dt,main address,.lead,.prose p,p.prose,.legal p,.history p,.member .body p,.fact p,.gallery figcaption,.gallery figcaption span,.cap,main p.muted,.stat span,.hero-lead,.cd-meta,.team-hero .hero-lead{font-size:1.125rem}}
-.link{font-size:1.05rem}
-.eyebrow{font-size:.84rem}
-.labeled figcaption strong,.gallery figcaption strong{font-size:1.3rem}
 
-/* alles größer */
-html{font-size:112.5%}
-@media (max-width:600px){html{font-size:106.25%}}
+
+/* Schrift überall größer */
+html{font-size:125%}
+@media (max-width:900px){html{font-size:118.75%}}
+@media (max-width:600px){html{font-size:112.5%}}
+body,main p,main li,main dd,main dt,main address,.lead,.prose p,p.prose,.legal p,.history p,.member .body p,.fact p,.gallery figcaption,.gallery figcaption span,.cap,main p.muted,.stat span,.hero-lead,.cd-meta,.team-hero .hero-lead{font-size:1.125rem;line-height:1.6}
+main h1,.stage h1.hero-title,.page-hero h1,.page-hero.hero-left h1{font-size:clamp(2rem,4.4vw,3.1rem)}
+main h2{font-size:clamp(1.5rem,3.1vw,2.3rem)}
+.link{font-size:1rem}
+.eyebrow{font-size:.8rem}
+.labeled figcaption strong,.gallery figcaption strong{font-size:1.25rem}
+@media (max-width:1440px){.stats.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.stats.four{grid-template-columns:1fr}}
+a.stat-link span{font-size:1rem}
 </style>
 </head>
 <body>
